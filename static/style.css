@@ -1,0 +1,23 @@
+body {
+    background: #f2f4f8;
+  }
+  .card {
+    border-radius: 10px;
+  }
+  .card-header {
+    font-weight: bold;
+  }
+  footer {
+    font-size: 0.9em;
+  }
+  .btn-info {
+    background-color: #17a2b8;
+    border: none;
+  }
+  .btn-info:hover {
+    background-color: #138496;
+  }
+  .card {
+    border-radius: 10px;
+  }
+  

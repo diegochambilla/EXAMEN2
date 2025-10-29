@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block content %}
+<h2 class="mb-4 text-center">📰 Publicaciones Recientes</h2>
+<div class="row">
+  {% for p in posts %}
+  <div class="col-md-6 mb-4">
+    <div class="card shadow-sm border-0 h-100">
+      <div class="card-body">
+        <h4 class="card-title text-primary">{{ p.title }}</h4>
+        <p class="card-text">{{ p.content }}</p>
+      </div>
+      <div class="card-footer bg-light text-end small text-muted">
+        Por <strong>{{ p.author }}</strong> — {{ p.created_at }}
+      </div>
+    </div>
+  </div>
+  {% else %}
+  <p class="text-center">No hay publicaciones aún 😔</p>
+  {% endfor %}
+</div>
+{% endblock %}
